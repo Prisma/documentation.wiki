@@ -66,7 +66,9 @@ The team created seven principles to guide the further development of the projec
 - The info is shareable
 
 # Milestones
-September 5, 2017: beta test at Huis Vandecruys in Deinze, Belgium
+August 18, 2017: beta test with volunteers. 
+
+September 5, 2017: guided beta test at care home Huis Vandecruys in Deinze, Belgium.
 
 September 16, 2017: launch of the Flemish version of the family app during the worldwide week of dementia. 
 
@@ -82,5 +84,5 @@ Skills we can use:
 
 The different repositories to work on:
 - Ionic frontend of the app <https://github.com/Prisma/prisma-frontend>
-- Laravel API and backend <https://github.com/Prisma/prisma-backend>
+- Laravel API  <https://github.com/Prisma/api>
 - Marketing website <https://github.com/Prisma/website>
