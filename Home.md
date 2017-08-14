@@ -9,6 +9,7 @@ Table of contents
 * Design principles
 * Milestones
 * Roadmap
+* [Business model](https://github.com/Prisma/documentation/wiki/Business-model)
 * Contributing
 
 # What is Prisma?
@@ -74,6 +75,9 @@ September 16, 2017: launch of the Flemish version of the family app during the w
 
 # Roadmap
 There's a clear product roadmap in [this Trello board](https://trello.com/b/Q0kmqLaA/prisma-roadmap). 
+
+# Business model
+* [Business model](https://github.com/Prisma/documentation/wiki/Business-model)
 
 # Contributing
 For now the team keeps the project controlled. We want to create a first version to thoroughly test.
