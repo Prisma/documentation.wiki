@@ -83,8 +83,9 @@ There's a clear product roadmap in [this Trello board](https://trello.com/b/Q0km
 For now the team keeps the project controlled. We want to create a first version to thoroughly test.
 If you'd like to help, contact the core team and explain why you would like to join. Tell us about your motivation and what you want to get out of this.
 
-Skills we can use: 
-- Creating an OSX app version from our Ionic code base.
+Help we can use: 
+- Creating an iOS app version from our Ionic code base.
+- Creating a web version from our Ionic code base.
 
 The different repositories to work on:
 - Ionic frontend of the app <https://github.com/Prisma/mobile-app>
