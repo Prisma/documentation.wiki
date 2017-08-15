@@ -87,6 +87,6 @@ Skills we can use:
 - Creating an OSX app version from our Ionic code base.
 
 The different repositories to work on:
-- Ionic frontend of the app <https://github.com/Prisma/prisma-frontend>
+- Ionic frontend of the app <https://github.com/Prisma/mobile-app>
 - Laravel API  <https://github.com/Prisma/api>
 - Marketing website <https://github.com/Prisma/website>
