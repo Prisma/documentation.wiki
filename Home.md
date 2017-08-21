@@ -7,6 +7,7 @@ Table of contents
 * Creating software for people with dementia
 * Vocabulary
 * Design principles
+* Design assets
 * Milestones
 * Roadmap
 * [Business model](https://github.com/Prisma/documentation/wiki/Business-model)
@@ -65,6 +66,10 @@ The team created seven principles to guide the further development of the projec
 - Inspires action
 - The stories can evolve
 - The info is shareable
+
+# Design assets
+All parts of Prisma share a similar look and feel. We use the same fonts, colors, components,.. When you design something new, check this below styletile.
+![Styletile](https://raw.githubusercontent.com/Prisma/documentation/master/styletile.png)
 
 # Milestones
 August 18, 2017: beta test with volunteers. 
